@@ -64,6 +64,18 @@ def committee_source_audit():
             if committee_watch.needs_watch(prior.get(no), record, result["sources"]):
                 watched = committee_watch.observe(session, prior.get(no), no, bill_id,
                                                    record.get("matched_law") or "", checked_at)
+                # Preserve the committee decision so a newly relevant or recovered HUB
+                # row can enroll without another stage-change event.
+                official = {(src["committee"], src["date"]) for src in result["sources"].values()
+                            if src.get("result") == "대안반영폐기" and src.get("committee") and src.get("date")}
+                if len(official) == 1:
+                    committee, day = official.pop()
+                    if watched.get("decision_date", day) != day:
+                        watched.update(state="CONFLICT", error="COMMITTEE_DATE_CHANGED")
+                    else:
+                        watched.update(committee=committee, decision_date=day, disposition="대안반영폐기")
+                elif len(official) > 1:
+                    watched.update(state="CONFLICT", error="COMMITTEE_SOURCES_DISAGREE")
                 result["watch"] = watched
                 if watched["state"] == "VERIFIED":
                     result["successor"] = {"bill_no": watched["verified_number"], "bill_id": watched["linked_id"],
