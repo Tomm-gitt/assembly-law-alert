@@ -59,3 +59,18 @@ def fetch_likms_successor_bill_ids(
 
     print(f"[INFO] LIKMS selRefBillId 관계: {original_bill_id} -> {ids or '-'}")
     return ids, [response.url]
+
+def fetch_numbered_alternative(session: requests.Session, bill_id: str) -> str:
+    """A DD draft label is not the numbered committee bill."""
+    response = session.get(LIKMS_DETAIL_URL, params={"billId": bill_id, "currMenuNo": "2600044"},
+                           headers=_headers(), timeout=30)
+    response.raise_for_status()
+    response.encoding = response.apparent_encoding or "utf-8"
+    soup = BeautifulSoup(response.text, "html.parser")
+    numbers = set()
+    for node in soup.select("h2, h3, h4, .bill_title, .subtit"):
+        title = clean(node.get_text(" ", strip=True))
+        match = re.match(r"^\[(\d{7})\]\s*.+\(대안\)", title)
+        if match:
+            numbers.add(match.group(1))
+    return numbers.pop() if len(numbers) == 1 else ""

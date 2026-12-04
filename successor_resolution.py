@@ -31,6 +31,14 @@ def _exact_api_row_by_id(session: requests.Session, bill_id: str) -> Optional[Di
             continue
         if row and clean(row.get("BILL_ID")) == bill_id:
             return row
+    # Some feeds ignore BILL_ID on unprocessed committee proposals. A number in the
+    # linked official title allows a second lookup; both identifiers must still match.
+    number = likms_successor.fetch_numbered_alternative(session, bill_id)
+    if number:
+        for endpoint, age in [(monitor.RECEIPT_API, False), (status_monitor.PROCESSED_API, True)]:
+            row = status_monitor.fetch_matching_row(session, endpoint, {"bill_no": number}, include_age=age)
+            if row and clean(row.get("BILL_ID")) == bill_id and clean(row.get("BILL_NO")) == number:
+                return row
     return None
 
 
