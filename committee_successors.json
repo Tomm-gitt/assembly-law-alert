@@ -1,0 +1,66 @@
+{
+  "checked_at": "2026-12-04T05:35:11+00:00",
+  "origins": {
+    "2205255": {
+      "checked_at": "2026-12-04T05:35:11+00:00",
+      "label": "DD21230",
+      "law": "가맹사업거래의 공정화에 관한 법률",
+      "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
+      "linked_id": "PRC_024220427DB24B569AE98E2B9FF93D",
+      "origin": "2205255",
+      "origin_id": "PRC_X2E4D0C9D2B7X1W0X4V9U1C4D2B3A0",
+      "state": "DRAFT"
+    },
+    "2207513": {
+      "checked_at": "2026-12-04T05:35:11+00:00",
+      "label": "DD21230",
+      "law": "가맹사업거래의 공정화에 관한 법률",
+      "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
+      "linked_id": "PRC_024220427DB24B569AE98E2B9FF93D",
+      "origin": "2207513",
+      "origin_id": "PRC_Z2A5Y0Y1X1V4D1C4A4B0J5J0H2G4H6",
+      "state": "DRAFT"
+    },
+    "2212623": {
+      "checked_at": "2026-12-04T05:35:11+00:00",
+      "label": "DD21230",
+      "law": "가맹사업거래의 공정화에 관한 법률",
+      "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
+      "linked_id": "PRC_024220427DB24B569AE98E2B9FF93D",
+      "origin": "2212623",
+      "origin_id": "PRC_S2A5Z0Z8Y2W0F0D9E3J5F0D6C7C1B8",
+      "state": "DRAFT"
+    },
+    "2216393": {
+      "checked_at": "2026-12-04T05:35:11+00:00",
+      "label": "DD21230",
+      "law": "가맹사업거래의 공정화에 관한 법률",
+      "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
+      "linked_id": "PRC_024220427DB24B569AE98E2B9FF93D",
+      "origin": "2216393",
+      "origin_id": "PRC_Y2Z6H0F1G2E7E1C4E5L7M2K8L9J6H5",
+      "state": "DRAFT"
+    },
+    "2216841": {
+      "checked_at": "2026-12-04T05:35:11+00:00",
+      "label": "DD21230",
+      "law": "가맹사업거래의 공정화에 관한 법률",
+      "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
+      "linked_id": "PRC_024220427DB24B569AE98E2B9FF93D",
+      "origin": "2216841",
+      "origin_id": "PRC_R2Z6A0Y2Y1W2V1W0D3E6C1D5B4C1A9",
+      "state": "DRAFT"
+    },
+    "2221449": {
+      "checked_at": "2026-12-04T05:35:11+00:00",
+      "label": "DD21230",
+      "law": "가맹사업거래의 공정화에 관한 법률",
+      "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
+      "linked_id": "PRC_024220427DB24B569AE98E2B9FF93D",
+      "origin": "2221449",
+      "origin_id": "PRC_L2J6J0I9G1H8O0Q9O0O7M1L9M8T3U9",
+      "state": "DRAFT"
+    }
+  },
+  "version": 1
+}
