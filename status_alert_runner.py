@@ -158,6 +158,18 @@ def main() -> int:
                     entry["content_error"] = str(exc)
             previous = entry.get("lifecycle") if isinstance(entry.get("lifecycle"), dict) else {}
             current = status_monitor.merge_snapshot(previous, current_raw)
+            # Keep the exact committee evidence apart from later plenary and successor events.
+            # Include a fresh negative observation, so a stale lookup is distinguishable from
+            # an officially queried bill without a committee decision.
+            entry["committee_observation"] = {
+                "bill_no": bill_no,
+                "bill_id": bill_id,
+                "committee": status_monitor.clean(current_raw.get("committee")),
+                "decision": status_monitor.clean(current_raw.get("committee_process_result")),
+                "decision_date": status_monitor.clean(current_raw.get("committee_process_date")),
+                "official_url": status_monitor.clean(current_raw.get("detail_link")),
+                "checked_at": now,
+            }
             changes = status_monitor.detect_changes(previous, current)
 
             # 이미 후속 대안으로 승계된 원의안은 상태만 갱신하고 이후 단계 알림은 보내지 않는다.
