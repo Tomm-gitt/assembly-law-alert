@@ -3,6 +3,7 @@ import json, os, concurrent.futures
 from pathlib import Path
 import requests
 import monitor, status_monitor, post_plenary
+from successor_resolution import find_verified_successor_bill
 OUT=Path("lifecycle-audit");OUT.mkdir(exist_ok=True)
 def audit(item):
  result=dict(item);session=requests.Session();session.headers.update(monitor.HEADERS)
@@ -55,6 +56,20 @@ def committee_source_audit():
                         "link": r.get("DETAIL_LINK") or r.get("LINK_URL")}
                 except (ValueError, RuntimeError, requests.RequestException) as exc:
                     result["sources"][endpoint] = {"error": type(exc).__name__}
+            for source in result["sources"].values():
+                if source.get("result") == "대안반영폐기":
+                    try:
+                        successor = find_verified_successor_bill(session, {**record, "bill_id": bill_id},
+                                                                 {"committee_process_date": source.get("date")})
+                        if successor:
+                            result["successor"] = {"bill_no": successor["bill_no"],
+                                                   "bill_id": successor["bill_id"],
+                                                   "relationship_source": successor["relationship_source"]}
+                        else:
+                            result["successor"] = {"pending": True}
+                    except (KeyError, ValueError, RuntimeError, requests.RequestException) as exc:
+                        result["successor"] = {"error": type(exc).__name__}
+                    break
         return result
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         evidence = list(pool.map(read_original, inventory.items()))

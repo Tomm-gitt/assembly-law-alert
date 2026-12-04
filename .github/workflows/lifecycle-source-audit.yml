@@ -1,5 +1,7 @@
 name: Read-only lifecycle source audit
 on:
+  schedule:
+    - cron: "20 23 * * *"  # 08:20 Asia/Seoul
   push:
     paths: ['lifecycle_source_audit.py', 'lifecycle_audit_input.json']
   workflow_dispatch:

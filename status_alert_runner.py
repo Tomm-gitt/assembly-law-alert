@@ -187,7 +187,7 @@ def main() -> int:
             elif _alternative_reflected(current_raw):
                 entry["status"] = "대안반영폐기"
                 try:
-                    successor = find_verified_successor_bill(session, entry, current_raw)
+                    successor = find_verified_successor_bill(session, {**entry, "bill_id": bill_id}, current_raw)
                 except Exception as exc:
                     successor = None
                     print(f"[WARN] 공식 위원회 대안 관계조회 실패: {entry.get('bill_no') or bill_id} / {exc}")
