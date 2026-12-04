@@ -15,6 +15,7 @@ def clean(value) -> str:
 def _exact_api_row_by_id(session: requests.Session, bill_id: str) -> Optional[Dict]:
     lookup = {"bill_id": bill_id}
     for endpoint, include_age in [
+        (monitor.RECEIPT_API, False),  # Committee alternatives appear in the receipt table before plenary processing.
         (monitor.MEMBER_BILLS_API, True),
         (status_monitor.PROCESSED_API, True),
     ]:
@@ -59,7 +60,7 @@ def _valid_relation_row(row: Dict, watched_law: str, original_no: str) -> bool:
         or row.get("RST_PROPOSER")
         or row.get("PUBL_PROPOSER")
     )
-    if not bill_no or bill_no == original_no:
+    if not (len(bill_no) == 7 and bill_no.isdigit()) or bill_no == original_no:
         return False
     if monitor.match_watched_law(bill_name) != watched_law:
         return False
@@ -70,6 +71,7 @@ def find_verified_successor_bill(
     session: requests.Session,
     original_entry: Dict,
     current_lifecycle: Dict,
+    evidence: Optional[Dict] = None,
 ) -> Optional[Dict]:
     watched_law = clean(original_entry.get("matched_law"))
     original_bill_id = clean(original_entry.get("bill_id"))
@@ -91,6 +93,8 @@ def find_verified_successor_bill(
         f"근거URL={evidence_urls}"
     )
 
+    if evidence is not None:
+        evidence.update(relation_bill_ids=relation_ids, official_original_urls=evidence_urls)
     validated: List[Dict] = []
     for relation_id in relation_ids:
         row = _exact_api_row_by_id(session, relation_id)

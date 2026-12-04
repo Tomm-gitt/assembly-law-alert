@@ -59,14 +59,29 @@ def committee_source_audit():
             for source in result["sources"].values():
                 if source.get("result") == "대안반영폐기":
                     try:
+                        relation = result["relation_evidence"] = {}
                         successor = find_verified_successor_bill(session, {**record, "bill_id": bill_id},
-                                                                 {"committee_process_date": source.get("date")})
+                                                                 {"committee_process_date": source.get("date")}, evidence=relation)
                         if successor:
                             result["successor"] = {"bill_no": successor["bill_no"],
                                                    "bill_id": successor["bill_id"],
                                                    "relationship_source": successor["relationship_source"]}
                         else:
                             result["successor"] = {"pending": True}
+                            from bs4 import BeautifulSoup
+                            for linked_id in relation.get("relation_bill_ids", []):
+                                official = session.get("https://likms.assembly.go.kr/bill/bi/billDetailPage.do",
+                                                       params={"billId": linked_id, "currMenuNo": "2600044"}, timeout=20)
+                                official.raise_for_status()
+                                official.encoding = official.apparent_encoding or "utf-8"
+                                page = BeautifulSoup(official.text, "html.parser")
+                                labels = []
+                                for tag in page.select("h2, h3, h4, dt, th, .bill_title, .subtit"):
+                                    label = tag.get_text(" ", strip=True)
+                                    if label and (record.get("matched_law", "") in label or "의안번호" in label):
+                                        sibling = tag.find_next_sibling()
+                                        labels.append([label[:180], (sibling.get_text(" ", strip=True) if sibling else "")[:120]])
+                                relation.setdefault("linked_headings", {})[linked_id] = labels[:8]
                     except (KeyError, ValueError, RuntimeError, requests.RequestException) as exc:
                         result["successor"] = {"error": type(exc).__name__}
                     break
