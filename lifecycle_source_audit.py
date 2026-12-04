@@ -28,7 +28,42 @@ def audit(item):
  except Exception as exc:
   result["error"]=str(exc)[:300];return result
  finally:session.close()
+def committee_source_audit():
+    """Read both Assembly tables by bill number, keeping committee dates distinct."""
+    inventory = json.loads(Path("seen_bills.json").read_text())
+    def read_original(item):
+        bill_id, record = item
+        no = str(record.get("bill_no") or "")
+        result = {"bill_no": no, "bill_id": bill_id, "sources": {}}
+        with requests.Session() as session:
+            session.headers.update(monitor.HEADERS)
+            for endpoint, params in [(monitor.MEMBER_BILLS_API, {"AGE": monitor.AGE}),
+                                     (status_monitor.JUDGE_API, {})]:
+                try:
+                    rows = status_monitor.safe_rows(session, endpoint, {
+                        **params, "BILL_NO": no, "pIndex": "1", "pSize": "100"})
+                    verified = [r for r in rows if str(r.get("BILL_NO") or "") == no
+                                and (not r.get("BILL_ID") or r["BILL_ID"] == bill_id)]
+                    if len(verified) != 1:
+                        result["sources"][endpoint] = {"matches": len(verified)}
+                        continue
+                    r = verified[0]
+                    result["sources"][endpoint] = {
+                        "matches": 1, "committee": r.get("COMMITTEE") or r.get("JRCMIT_NM"),
+                        "result": r.get("CMT_PROC_RESULT_CD") or r.get("JRCMIT_PROC_RSLT"),
+                        "date": r.get("CMT_PROC_DT") or r.get("JRCMIT_PROC_DT"),
+                        "link": r.get("DETAIL_LINK") or r.get("LINK_URL")}
+                except (ValueError, RuntimeError, requests.RequestException) as exc:
+                    result["sources"][endpoint] = {"error": type(exc).__name__}
+        return result
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        evidence = list(pool.map(read_original, inventory.items()))
+    (OUT / "committee-decisions.json").write_text(json.dumps(evidence, ensure_ascii=False))
+    for record in evidence:
+        print("COMMITTEE_CHECK " + json.dumps(record, ensure_ascii=False), flush=True)
+
 if __name__=="__main__":
+ committee_source_audit()
  items=json.loads(Path("lifecycle_audit_input.json").read_text())
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:results=list(pool.map(audit,items))
  (OUT/"results.json").write_text(json.dumps(results,ensure_ascii=False,indent=2))
