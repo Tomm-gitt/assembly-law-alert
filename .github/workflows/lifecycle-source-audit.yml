@@ -3,10 +3,14 @@ on:
   schedule:
     - cron: "20 23 * * *"  # 08:20 Asia/Seoul
   push:
-    paths: ['lifecycle_source_audit.py', 'lifecycle_audit_input.json']
+    branches: [main]
+    paths: ['lifecycle_source_audit.py', 'lifecycle_audit_input.json', 'committee_watch.py', '.github/workflows/lifecycle-source-audit.yml']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: committee-source-snapshot
+  cancel-in-progress: false
 jobs:
   audit:
     runs-on: macos-latest
@@ -17,10 +21,22 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - run: python -m unittest test_committee_watch
       - name: Read official bill sources without notifications
         env:
           ASSEMBLY_API_KEY: ${{ secrets.ASSEMBLY_API_KEY }}
         run: python lifecycle_source_audit.py
+      - name: Persist public official observations for independent HUB reconciliation
+        if: ${{ !cancelled() && hashFiles('committee_successors.json') != '' && github.ref == 'refs/heads/main' }}
+        run: |
+          git add -- committee_successors.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Record official committee successor observations"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 3
+          done
+          exit 1
       - uses: actions/upload-artifact@v4
         if: always()
         with:
