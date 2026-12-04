@@ -32,4 +32,21 @@ class NotificationContractTests(unittest.TestCase):
         self.assertEqual(p['sourceId'],'original')
         self.assertEqual(p['stageDate'],'2026-10-01')
 
+class CommitteeAlternativeTitleTests(unittest.TestCase):
+    def test_only_one_official_number_in_an_alternative_title_is_accepted(self):
+        import likms_successor
+        cases = [
+            (["[DD21230] 법률안(대안)"], ""),
+            (["[2221234] 법률안(대안)(정무위원장)"], "2221234"),
+            (["[2221234] 법률안(일부개정)"], ""),
+            (["[2221234] 법률안(대안)", "[2221235] 법률안(대안)"], ""),
+        ]
+        for titles, expected in cases:
+            with self.subTest(titles=titles):
+                session = Mock()
+                session.get.return_value.text = "".join("<h3>" + title + "</h3>" for title in titles)
+                session.get.return_value.apparent_encoding = "utf-8"
+                self.assertEqual(likms_successor.fetch_numbered_alternative(session, "linked-id"), expected)
+
+
 if __name__=='__main__':unittest.main()
