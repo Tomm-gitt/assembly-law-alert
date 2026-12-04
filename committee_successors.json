@@ -1,8 +1,11 @@
 {
-  "checked_at": "2026-12-04T05:35:11+00:00",
+  "checked_at": "2026-12-04T05:42:14+00:00",
   "origins": {
     "2205255": {
-      "checked_at": "2026-12-04T05:35:11+00:00",
+      "checked_at": "2026-12-04T05:42:14+00:00",
+      "committee": "정무위원회",
+      "decision_date": "2026-12-03",
+      "disposition": "대안반영폐기",
       "label": "DD21230",
       "law": "가맹사업거래의 공정화에 관한 법률",
       "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
@@ -12,7 +15,10 @@
       "state": "DRAFT"
     },
     "2207513": {
-      "checked_at": "2026-12-04T05:35:11+00:00",
+      "checked_at": "2026-12-04T05:42:14+00:00",
+      "committee": "정무위원회",
+      "decision_date": "2026-12-03",
+      "disposition": "대안반영폐기",
       "label": "DD21230",
       "law": "가맹사업거래의 공정화에 관한 법률",
       "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
@@ -22,7 +28,10 @@
       "state": "DRAFT"
     },
     "2212623": {
-      "checked_at": "2026-12-04T05:35:11+00:00",
+      "checked_at": "2026-12-04T05:42:14+00:00",
+      "committee": "정무위원회",
+      "decision_date": "2026-12-03",
+      "disposition": "대안반영폐기",
       "label": "DD21230",
       "law": "가맹사업거래의 공정화에 관한 법률",
       "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
@@ -32,7 +41,10 @@
       "state": "DRAFT"
     },
     "2216393": {
-      "checked_at": "2026-12-04T05:35:11+00:00",
+      "checked_at": "2026-12-04T05:42:14+00:00",
+      "committee": "정무위원회",
+      "decision_date": "2026-12-03",
+      "disposition": "대안반영폐기",
       "label": "DD21230",
       "law": "가맹사업거래의 공정화에 관한 법률",
       "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
@@ -42,7 +54,10 @@
       "state": "DRAFT"
     },
     "2216841": {
-      "checked_at": "2026-12-04T05:35:11+00:00",
+      "checked_at": "2026-12-04T05:42:14+00:00",
+      "committee": "정무위원회",
+      "decision_date": "2026-12-03",
+      "disposition": "대안반영폐기",
       "label": "DD21230",
       "law": "가맹사업거래의 공정화에 관한 법률",
       "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
@@ -52,7 +67,10 @@
       "state": "DRAFT"
     },
     "2221449": {
-      "checked_at": "2026-12-04T05:35:11+00:00",
+      "checked_at": "2026-12-04T05:42:14+00:00",
+      "committee": "정무위원회",
+      "decision_date": "2026-12-03",
+      "disposition": "대안반영폐기",
       "label": "DD21230",
       "law": "가맹사업거래의 공정화에 관한 법률",
       "link": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
