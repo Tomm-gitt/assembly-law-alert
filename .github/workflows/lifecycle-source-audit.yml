@@ -2,6 +2,7 @@ name: Read-only lifecycle source audit
 on:
   schedule:
     - cron: "20 23 * * *"  # 08:20 Asia/Seoul
+    - cron: "5 0 * * *"    # 09:05 Asia/Seoul fallback
   push:
     branches: [main]
     paths: ['lifecycle_source_audit.py', 'lifecycle_audit_input.json', 'committee_watch.py', '.github/workflows/lifecycle-source-audit.yml']
@@ -17,17 +18,50 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'schedule' && 'main' || github.sha }}
+      - name: Check whether today's scheduled observation is already available
+        id: freshness
+        env:
+          AUDIT_CRON: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone, timedelta
+          from pathlib import Path
+
+          kst = timezone(timedelta(hours=9))
+          current = False
+          if os.environ["AUDIT_CRON"] == "5 0 * * *":
+              try:
+                  snapshot = json.loads(Path("committee_successors.json").read_text())
+                  origins = snapshot["origins"]
+                  today = datetime.now(kst).date()
+                  fresh = lambda stamp: datetime.fromisoformat(stamp).astimezone(kst).date() == today
+                  current = snapshot["version"] == 1 and bool(origins) and fresh(snapshot["checked_at"]) and all(
+                      row["state"] in {"DRAFT", "VERIFIED"} and fresh(row["checked_at"])
+                      for row in origins.values()
+                  )
+              except (OSError, ValueError, KeyError, TypeError, AttributeError):
+                  pass
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"needed={str(not current).lower()}", file=output)
+          PY
       - uses: actions/setup-python@v5
+        if: steps.freshness.outputs.needed == 'true'
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt
-      - run: python -m unittest test_committee_watch
+      - if: steps.freshness.outputs.needed == 'true'
+        run: pip install -r requirements.txt
+      - if: steps.freshness.outputs.needed == 'true'
+        run: python -m unittest test_committee_watch
       - name: Read official bill sources without notifications
+        if: steps.freshness.outputs.needed == 'true'
         env:
           ASSEMBLY_API_KEY: ${{ secrets.ASSEMBLY_API_KEY }}
         run: python lifecycle_source_audit.py
       - name: Persist public official observations for independent HUB reconciliation
-        if: ${{ !cancelled() && hashFiles('committee_successors.json') != '' && github.ref == 'refs/heads/main' }}
+        if: ${{ success() && steps.freshness.outputs.needed == 'true' && hashFiles('committee_successors.json') != '' && github.ref == 'refs/heads/main' }}
         run: |
           git add -- committee_successors.json
           git diff --cached --quiet && exit 0
@@ -38,7 +72,7 @@ jobs:
           done
           exit 1
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: ${{ !cancelled() && steps.freshness.outputs.needed == 'true' }}
         with:
           name: lifecycle-source-audit
           path: lifecycle-audit/
