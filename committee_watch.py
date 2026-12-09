@@ -79,17 +79,24 @@ def official_members(session, target, linked):
     response.raise_for_status()
     doc = BeautifulSoup(response.content, "html.parser", from_encoding="utf-8")
     members = {}
+    displayed_ids = set()
     for tag in doc.select("a[data-bill-id]"):
-        no = tag.get("data-bill-no") or tag.get_text(strip=True)
-        bill_id = tag["data-bill-id"]
-        if bill_id == linked:
+        explicit_number = tag.get("data-bill-no")
+        no = (explicit_number or tag.get_text(strip=True)).strip()
+        bill_id = tag["data-bill-id"].strip()
+        if not bill_id or bill_id == linked:
             continue
-        if not re.fullmatch(r"\d{7}", no) or not re.fullmatch(r"PRC_[A-Za-z0-9]+", bill_id):
+        if not re.fullmatch(r"PRC_[A-Za-z0-9]+", bill_id):
+            raise ValueError("OFFICIAL_MEMBER_IDENTITY_MISMATCH")
+        displayed_ids.add(bill_id)
+        if not explicit_number and not re.fullmatch(r"\d{7}", no):
+            continue  # The desktop/mobile markup also links the bill title and icons.
+        if not re.fullmatch(r"\d{7}", no):
             raise ValueError("OFFICIAL_MEMBER_IDENTITY_MISMATCH")
         if no in members and members[no] != bill_id:
             raise ValueError("OFFICIAL_MEMBER_IDENTITY_MISMATCH")
         members[no] = bill_id
-    if not members or len(set(members.values())) != len(members):
+    if not members or set(members.values()) != displayed_ids or len(displayed_ids) != len(members):
         raise ValueError("OFFICIAL_MEMBERS_UNAVAILABLE")
     return members
 
