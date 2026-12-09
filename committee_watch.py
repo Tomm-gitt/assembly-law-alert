@@ -10,6 +10,9 @@ import monitor
 import status_monitor
 
 DETAIL = likms_successor.LIKMS_DETAIL_URL
+INTEGRATED = "ALLBILLV2"
+COMMITTEE_MEETINGS = "BILLJUDGECONF"
+ALTERNATIVE_INFO = "https://likms.assembly.go.kr/bill/bi/bill/detail/anBillInfo.do"
 
 
 def utc_now():
@@ -32,21 +35,63 @@ def heading(doc):
     raise ValueError("OFFICIAL_BILL_HEADING_MISSING")
 
 
-def registered(session, linked, number):
-    # Some APIs ignore BILL_ID. Require both returned identifiers, including when
-    # querying the receipt register by the newly published number.
-    failures = []
+def exact_rows(session, endpoint, linked, number, **filters):
+    rows = status_monitor.safe_rows(session, endpoint, {
+        "BILL_NO": number, "BILL_ID": linked, "pIndex": "1", "pSize": "100", **filters
+    })
+    matches = [row for row in rows
+               if str(row.get("BILL_NO", "")) == number or str(row.get("BILL_ID", "")) == linked]
+    if any(str(row.get("BILL_NO", "")) != number or str(row.get("BILL_ID", "")) != linked
+           for row in matches):
+        raise ValueError("REGISTER_IDENTITY_MISMATCH")
+    return matches
+
+
+def registry_record(session, linked, number):
+    errors = []
     for endpoint, age in [(monitor.RECEIPT_API, False), (status_monitor.PROCESSED_API, True)]:
         try:
-            row = status_monitor.fetch_matching_row(session, endpoint, {"bill_no": number}, include_age=age)
-        except (ValueError, RuntimeError, requests.RequestException) as exc:
-            failures.append(type(exc).__name__)
+            rows = exact_rows(session, endpoint, linked, number, **({"AGE": monitor.AGE} if age else {}))
+            if rows:
+                return rows[0]
+        except (RuntimeError, requests.RequestException) as exc:
+            errors.append(exc)
+    try:
+        integrated = exact_rows(session, INTEGRATED, linked, number, ERACO=monitor.ERACO)
+        meetings = exact_rows(session, COMMITTEE_MEETINGS, linked, number)
+        if len(integrated) == 1 and meetings:
+            return integrated[0]
+    except (RuntimeError, requests.RequestException) as exc:
+        errors.append(exc)
+    if errors:
+        raise RuntimeError("REGISTER_LOOKUP_FAILED") from errors[-1]
+    return None
+
+
+def official_members(session, target, linked):
+    fields = {tag["name"]: tag.get("value", "") for tag in target.select("form#form input[name]")}
+    if fields.get("billId") != linked:
+        raise ValueError("ALTERNATIVE_IDENTITY_MISMATCH")
+    response = session.post(ALTERNATIVE_INFO, data=fields, headers={
+        **likms_successor._headers(), "X-Requested-With": "XMLHttpRequest",
+        "Referer": DETAIL + "?" + urlencode({"billId": linked, "currMenuNo": "2600044"}),
+    }, timeout=25)
+    response.raise_for_status()
+    doc = BeautifulSoup(response.content, "html.parser", from_encoding="utf-8")
+    members = {}
+    for tag in doc.select("a[data-bill-id]"):
+        no = tag.get("data-bill-no") or tag.get_text(strip=True)
+        bill_id = tag["data-bill-id"]
+        if bill_id == linked:
             continue
-        if row and str(row.get("BILL_ID")) == linked and str(row.get("BILL_NO")) == number:
-            return True
-    if failures:
-        raise RuntimeError("REGISTER_LOOKUP_FAILED")
-    return False
+        if not re.fullmatch(r"\d{7}", no) or not re.fullmatch(r"PRC_[A-Za-z0-9]+", bill_id):
+            raise ValueError("OFFICIAL_MEMBER_IDENTITY_MISMATCH")
+        if no in members and members[no] != bill_id:
+            raise ValueError("OFFICIAL_MEMBER_IDENTITY_MISMATCH")
+        members[no] = bill_id
+    if not members or len(set(members.values())) != len(members):
+        raise ValueError("OFFICIAL_MEMBERS_UNAVAILABLE")
+    return members
 
 
 def observe(session, previous, no, bill_id, law, checked_at):
@@ -55,10 +100,17 @@ def observe(session, previous, no, bill_id, law, checked_at):
     r = dict(previous or {}, origin=no, origin_id=bill_id, law=law, checked_at=checked_at)
     r.pop("error", None)
     try:
-        original = page(session, bill_id)
-        if heading(original)[0] != no:
-            raise ValueError("ORIGINAL_IDENTITY_MISMATCH")
-        ids = {tag.get("value", "").strip() for tag in original.select('input[name="selRefBillId"]')}
+        try:
+            original = page(session, bill_id)
+        except requests.RequestException:
+            if not r.get("linked_id"):
+                raise
+            # The official alternative's reverse list still has to prove the link.
+            ids = {r["linked_id"]}
+        else:
+            if heading(original)[0] != no:
+                raise ValueError("ORIGINAL_IDENTITY_MISMATCH")
+            ids = {tag.get("value", "").strip() for tag in original.select('input[name="selRefBillId"]')}
         ids.discard("")
         ids.discard(bill_id)
         if not ids:
@@ -87,8 +139,19 @@ def observe(session, previous, no, bill_id, law, checked_at):
         if r.get("candidate") and r["candidate"] != label:
             raise ValueError("OFFICIAL_NUMBER_CHANGED")
         r.update(candidate=label, first_numbered_at=r.get("first_numbered_at") or checked_at)
-        if registered(session, linked, label):
-            r.update(state="VERIFIED", verified_number=label)
+        members = official_members(session, target, linked)
+        if members.get(no) != bill_id:
+            raise ValueError("OFFICIAL_MEMBER_IDENTITY_MISMATCH")
+        if r.get("official_members") and r["official_members"] != members:
+            raise ValueError("OFFICIAL_MEMBERS_CHANGED")
+        r["official_members"] = members
+        record = registry_record(session, linked, label)
+        if record:
+            proposal_date = str(record.get("PPSL_DT") or record.get("PROPOSE_DT") or "")
+            r.update(state="VERIFIED", verified_number=label,
+                     review={"number": label, "id": linked, "title": name,
+                             "published": proposal_date,
+                             "proposer": record.get("PPSR_NM") or record.get("PPSR_KIND") or ""})
         else:
             r["state"] = "REGISTER_PENDING"
     except Exception as exc:

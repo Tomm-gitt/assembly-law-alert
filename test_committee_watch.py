@@ -24,7 +24,11 @@ class WatchTests(unittest.TestCase):
                 return doc(f"[{label}] {LAW} 일부개정법률안(대안)(정무위원장)")
             return doc(f"[{key[4:]}] {LAW} 일부개정법률안",
                        f'<input name="selRefBillId" value="{TARGET}"/>')
-        with patch.object(watch, "page", side_effect=fetch), patch.object(watch, "registered", return_value=api):
+        members = {n: "PRC_"+n for n in ORIGINS}
+        record = {"BILL_ID": TARGET, "BILL_NO": NUMBER, "PPSL_DT": "2026-12-05"} if api else None
+        with (patch.object(watch, "page", side_effect=fetch),
+              patch.object(watch, "registry_record", return_value=record),
+              patch.object(watch, "official_members", return_value=members)):
             return {n: watch.observe(Mock(), prior.get(n), n, "PRC_"+n, LAW, "2026-12-05T00:00:00Z") for n in ORIGINS}
 
     def test_same_url_and_stage_draft_to_number(self):
@@ -46,9 +50,29 @@ class WatchTests(unittest.TestCase):
         verified = self.observations(retry, NUMBER)
         self.assertTrue(all(x["state"] == "VERIFIED" for x in verified.values()))
 
-    def test_register_requires_exact_number_and_internal_id(self):
-        with patch.object(watch.status_monitor, "fetch_matching_row", return_value={"BILL_ID": "PRC_OTHER", "BILL_NO": NUMBER}):
-            self.assertFalse(watch.registered(Mock(), TARGET, NUMBER))
-        with patch.object(watch.status_monitor, "fetch_matching_row", side_effect=requests.Timeout):
+    def test_registry_requires_both_exact_fallback_sources(self):
+        matching = {"BILL_ID": TARGET, "BILL_NO": NUMBER, "PPSL_DT": "2026-12-05"}
+        replies = {watch.INTEGRATED: [matching], watch.COMMITTEE_MEETINGS: [matching, matching]}
+        def api(_session, endpoint, _params):
+            if endpoint == watch.monitor.RECEIPT_API:
+                raise requests.Timeout()
+            return replies.get(endpoint, [])
+        with patch.object(watch.status_monitor, "safe_rows", side_effect=api):
+            self.assertEqual(watch.registry_record(Mock(), TARGET, NUMBER), matching)
+            replies[watch.COMMITTEE_MEETINGS] = []
             with self.assertRaisesRegex(RuntimeError, "REGISTER_LOOKUP_FAILED"):
-                watch.registered(Mock(), TARGET, NUMBER)
+                watch.registry_record(Mock(), TARGET, NUMBER)
+            replies[watch.COMMITTEE_MEETINGS] = [{**matching, "BILL_ID": "PRC_OTHER"}]
+            with self.assertRaisesRegex(ValueError, "REGISTER_IDENTITY_MISMATCH"):
+                watch.registry_record(Mock(), TARGET, NUMBER)
+
+    def test_full_official_reverse_list_agrees_with_origin_identity(self):
+        doc_with_origin = doc(f"[{ORIGINS[0]}] {LAW}", f'<input name="selRefBillId" value="{TARGET}"/>')
+        target = doc(f"[{NUMBER}] {LAW} 일부개정법률안(대안)")
+        with (patch.object(watch, "page", side_effect=[doc_with_origin, target]),
+              patch.object(watch, "official_members", return_value={ORIGINS[1]: "PRC_OTHER"}),
+              patch.object(watch, "registry_record") as registry):
+            r = watch.observe(Mock(), {}, ORIGINS[0], "PRC_"+ORIGINS[0], LAW, "2026-12-05T00:00:00Z")
+            self.assertEqual(r["state"], "ERROR")
+            self.assertEqual(r["error"], "OFFICIAL_MEMBER_IDENTITY_MISMATCH")
+            registry.assert_not_called()

@@ -220,6 +220,39 @@ def fetch_recent_receipts(session: requests.Session, cutoff: date) -> List[Dict]
     return results
 
 
+def fetch_recent_committee_alternatives(session: requests.Session, cutoff: date) -> List[Dict]:
+    endpoint = "ALLBILLV2"
+    bills = []
+    for page in range(1, MAX_PAGES + 1):
+        data = request_api(session, endpoint, {
+            "ERACO": ERACO, "pIndex": str(page), "pSize": str(PAGE_SIZE),
+            "PPSL_DT_FROM": cutoff.isoformat(),
+        })
+        rows = parse_rows(data, endpoint)
+        dates = []
+        for row in rows:
+            day = parse_date(row.get("PPSL_DT"))
+            if day:
+                dates.append(day)
+            no = str(row.get("BILL_NO") or "")
+            bill_id = str(row.get("BILL_ID") or "")
+            title = str(row.get("BILL_NM") or "")
+            if (not day or day < cutoff or str(row.get("ERACO")) != ERACO
+                    or not re.fullmatch(r"\d{7}", no) or not re.fullmatch(r"PRC_[A-Za-z0-9]+", bill_id)
+                    or "(대안)" not in title or not match_watched_law(title)):
+                continue
+            bills.append({
+                "bill_id": bill_id, "bill_no": no, "bill_name": title, "proposal_date": day.isoformat(),
+                "proposer": row.get("PPSR_NM"), "proposer_kind": row.get("PPSR_KND") or "위원장",
+                "committee": row.get("JRCMIT_NM"), "process_result": row.get("RGS_CONF_RSLT"),
+                "detail_link": f"https://likms.assembly.go.kr/bill/billDetail.do?billId={bill_id}",
+                "source": endpoint,
+            })
+        if len(rows) < PAGE_SIZE or dates and max(dates) < cutoff:
+            break
+    return bills
+
+
 def merge_by_bill_id(*groups: Iterable[Dict]) -> List[Dict]:
     merged: Dict[str, Dict] = {}
     for group in groups:
@@ -358,10 +391,19 @@ def main() -> int:
     member_bills = fetch_recent_member_bills(session, cutoff)
     print(f"[INFO] 최근 의원발의 법률안: {len(member_bills)}건")
 
-    receipt_bills = fetch_recent_receipts(session, cutoff)
+    try:
+        receipt_bills = fetch_recent_receipts(session, cutoff)
+    except (RuntimeError, requests.RequestException) as exc:
+        receipt_bills = []
+        print(f"[WARN] 접수 목록 재조회 필요: {type(exc).__name__}")
     print(f"[INFO] 최근 접수 법률안: {len(receipt_bills)}건")
 
-    all_bills = merge_by_bill_id(receipt_bills, member_bills)
+    try:
+        alternatives = fetch_recent_committee_alternatives(session, cutoff)
+    except (RuntimeError, requests.RequestException) as exc:
+        alternatives = []
+        print(f"[WARN] 위원회 대안 통합 목록 재조회 필요: {type(exc).__name__}")
+    all_bills = merge_by_bill_id(receipt_bills, alternatives, member_bills)
     watched: List[Dict] = []
     for bill in all_bills:
         matched_law = match_watched_law(str(bill.get("bill_name") or ""))
