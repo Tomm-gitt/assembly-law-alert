@@ -76,3 +76,16 @@ class WatchTests(unittest.TestCase):
             self.assertEqual(r["state"], "ERROR")
             self.assertEqual(r["error"], "OFFICIAL_MEMBER_IDENTITY_MISMATCH")
             registry.assert_not_called()
+
+    def test_official_desktop_and_mobile_link_markup(self):
+        target = doc(f"[{NUMBER}] Alternative", f'<form id="form"><input name="billId" value="{TARGET}"></form>')
+        session = Mock()
+        session.post.return_value.content = (
+            b'<a data-bill-id="PRC_ONE">2205255</a><a data-bill-id="PRC_ONE">Title</a>'
+            b'<a data-bill-id="PRC_ONE"></a><a data-bill-id="PRC_ONE" data-bill-no="2205255">2205255</a>'
+            b'<a data-bill-id="PRC_TWO">2216841</a>'
+        )
+        self.assertEqual(watch.official_members(session, target, TARGET), {"2205255": "PRC_ONE", "2216841": "PRC_TWO"})
+        session.post.return_value.content += b'<a data-bill-id="PRC_INCOMPLETE">Title only</a>'
+        with self.assertRaisesRegex(ValueError, "OFFICIAL_MEMBERS_UNAVAILABLE"):
+            watch.official_members(session, target, TARGET)
