@@ -14,7 +14,7 @@
     "committee_observation": {
       "bill_id": "PRC_033ED77813EC4A3C9E1C676BC657B9",
       "bill_no": "2221800",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -38,12 +38,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_033ED77813EC4A3C9E1C676BC657B9",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-10-08T06:34:37+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-10-07",
@@ -63,7 +63,7 @@
     "committee_observation": {
       "bill_id": "PRC_13D13E5C1AC146229BE09AA0DE44EB",
       "bill_no": "2222368",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -87,12 +87,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_13D13E5C1AC146229BE09AA0DE44EB",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-04T06:36:44+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-11-03",
@@ -154,7 +154,7 @@
     "committee_observation": {
       "bill_id": "PRC_235E3E0835D443E199358B8194CC78",
       "bill_no": "2222663",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -178,12 +178,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_235E3E0835D443E199358B8194CC78",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-13T06:34:06+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-11-12",
@@ -203,7 +203,7 @@
     "committee_observation": {
       "bill_id": "PRC_28975E3D0EBC4070A0E632E1C00B17",
       "bill_no": "2222423",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -227,12 +227,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_28975E3D0EBC4070A0E632E1C00B17",
-        "verified_at": "2026-12-11T07:43:35+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-05T06:39:04+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-11-04",
@@ -252,7 +252,7 @@
     "committee_observation": {
       "bill_id": "PRC_289F7A2AAFE24257BD9E39C873A107",
       "bill_no": "2223779",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -276,12 +276,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_289F7A2AAFE24257BD9E39C873A107",
-        "verified_at": "2026-12-11T07:43:35+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-12-11T06:38:20+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-12-10",
@@ -301,8 +301,8 @@
     "committee_observation": {
       "bill_id": "PRC_2BF8E9141A7944708DDFF936702CAD",
       "bill_no": "2223830",
-      "checked_at": "2026-12-11T08:04:23+09:00",
-      "committee": "",
+      "checked_at": "2026-12-12T06:39:27+09:00",
+      "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
       "official_url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2BF8E9141A7944708DDFF936702CAD&ageFrom=22&ageTo=22"
@@ -318,12 +318,22 @@
         "systemKey": "국회|PRC_2BF8E9141A7944708DDFF936702CAD",
         "verified_at": "2026-12-11T06:38:20+09:00",
         "version": "2026-09-30-v1"
+      },
+      "ASSEMBLY_STAGE|국회|PRC_2BF8E9141A7944708DDFF936702CAD|소관위원회 회부|2026-12-11": {
+        "currentStage": "소관위원회 회부",
+        "eventKey": "ASSEMBLY_STAGE|국회|PRC_2BF8E9141A7944708DDFF936702CAD|소관위원회 회부|2026-12-11",
+        "outcome": "APPLIED",
+        "projectionsConsistent": true,
+        "systemKey": "국회|PRC_2BF8E9141A7944708DDFF936702CAD",
+        "verified_at": "2026-12-12T06:39:27+09:00",
+        "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_changed_at": "2026-12-12T06:39:27+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
-      "committee": "",
-      "committee_referral_date": "",
+      "committee": "정무위원회",
+      "committee_referral_date": "2026-12-11",
       "detail_link": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2BF8E9141A7944708DDFF936702CAD&ageFrom=22&ageTo=22",
       "government_transfer_date": "",
       "law_submit_date": "",
@@ -340,7 +350,7 @@
     "committee_observation": {
       "bill_id": "PRC_2D6C6F6A79AD489DA3D890DCD9953C",
       "bill_no": "2223643",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -364,12 +374,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_2D6C6F6A79AD489DA3D890DCD9953C",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-12-09T06:44:14+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-12-08",
@@ -389,7 +399,7 @@
     "committee_observation": {
       "bill_id": "PRC_2F82FC77D2304992B40F18CAB2EAE4",
       "bill_no": "2222179",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -413,12 +423,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_2F82FC77D2304992B40F18CAB2EAE4",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-10-30T06:34:14+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-10-29",
@@ -438,7 +448,7 @@
     "committee_observation": {
       "bill_id": "PRC_3004DD3B5F0C42F7897A68BFFA63A1",
       "bill_no": "2222202",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -462,12 +472,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_3004DD3B5F0C42F7897A68BFFA63A1",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-10-30T06:34:14+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-10-29",
@@ -487,7 +497,7 @@
     "committee_observation": {
       "bill_id": "PRC_302FF5E64F654B2A848956A13372A4",
       "bill_no": "2222611",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -511,12 +521,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_302FF5E64F654B2A848956A13372A4",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-12T06:35:17+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2026-11-11",
@@ -536,7 +546,7 @@
     "committee_observation": {
       "bill_id": "PRC_30EBEBEE8A2C4D00836DEB620E01FF",
       "bill_no": "2223462",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "농림축산식품해양수산위원회",
       "decision": "",
       "decision_date": "",
@@ -560,12 +570,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_30EBEBEE8A2C4D00836DEB620E01FF",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-12-03T07:14:16+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "농림축산식품해양수산위원회",
       "committee_referral_date": "2026-12-02",
@@ -585,7 +595,7 @@
     "committee_observation": {
       "bill_id": "PRC_3ADA30B172634499B7EB62780610E3",
       "bill_no": "2222132",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -609,12 +619,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_3ADA30B172634499B7EB62780610E3",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-10-29T06:44:39+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-10-28",
@@ -685,7 +695,7 @@
     "committee_observation": {
       "bill_id": "PRC_5D24AA12C5D44483AB914989BE5B34",
       "bill_no": "2223246",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "기후에너지환경노동위원회",
       "decision": "",
       "decision_date": "",
@@ -709,12 +719,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_5D24AA12C5D44483AB914989BE5B34",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-27T06:34:10+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "기후에너지환경노동위원회",
       "committee_referral_date": "2026-11-26",
@@ -734,7 +744,7 @@
     "committee_observation": {
       "bill_id": "PRC_5EE530A04BED4446973D6E52ADD6E0",
       "bill_no": "2222410",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -758,12 +768,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_5EE530A04BED4446973D6E52ADD6E0",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-05T06:39:04+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2026-11-04",
@@ -783,8 +793,8 @@
     "committee_observation": {
       "bill_id": "PRC_5FB6DD223DF6434C9EE9BC36FBE29F",
       "bill_no": "2223855",
-      "checked_at": "2026-12-11T08:04:23+09:00",
-      "committee": "",
+      "checked_at": "2026-12-12T06:39:27+09:00",
+      "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
       "official_url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5FB6DD223DF6434C9EE9BC36FBE29F&ageFrom=22&ageTo=22"
@@ -800,12 +810,22 @@
         "systemKey": "국회|PRC_5FB6DD223DF6434C9EE9BC36FBE29F",
         "verified_at": "2026-12-11T06:38:20+09:00",
         "version": "2026-09-30-v1"
+      },
+      "ASSEMBLY_STAGE|국회|PRC_5FB6DD223DF6434C9EE9BC36FBE29F|소관위원회 회부|2026-12-11": {
+        "currentStage": "소관위원회 회부",
+        "eventKey": "ASSEMBLY_STAGE|국회|PRC_5FB6DD223DF6434C9EE9BC36FBE29F|소관위원회 회부|2026-12-11",
+        "outcome": "APPLIED",
+        "projectionsConsistent": true,
+        "systemKey": "국회|PRC_5FB6DD223DF6434C9EE9BC36FBE29F",
+        "verified_at": "2026-12-12T06:39:27+09:00",
+        "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_changed_at": "2026-12-12T06:39:27+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
-      "committee": "",
-      "committee_referral_date": "",
+      "committee": "정무위원회",
+      "committee_referral_date": "2026-12-11",
       "detail_link": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5FB6DD223DF6434C9EE9BC36FBE29F&ageFrom=22&ageTo=22",
       "government_transfer_date": "",
       "law_submit_date": "",
@@ -930,7 +950,7 @@
     "committee_observation": {
       "bill_id": "PRC_9703C683C6F74CD9B1780D9E0A2B1F",
       "bill_no": "2222609",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -954,12 +974,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_9703C683C6F74CD9B1780D9E0A2B1F",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-12T06:35:17+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-11-11",
@@ -979,8 +999,8 @@
     "committee_observation": {
       "bill_id": "PRC_9B0FF6E21FC649F093768F4663804C",
       "bill_no": "2223841",
-      "checked_at": "2026-12-11T08:04:23+09:00",
-      "committee": "",
+      "checked_at": "2026-12-12T06:39:27+09:00",
+      "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
       "official_url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9B0FF6E21FC649F093768F4663804C&ageFrom=22&ageTo=22"
@@ -996,12 +1016,22 @@
         "systemKey": "국회|PRC_9B0FF6E21FC649F093768F4663804C",
         "verified_at": "2026-12-11T06:38:20+09:00",
         "version": "2026-09-30-v1"
+      },
+      "ASSEMBLY_STAGE|국회|PRC_9B0FF6E21FC649F093768F4663804C|소관위원회 회부|2026-12-11": {
+        "currentStage": "소관위원회 회부",
+        "eventKey": "ASSEMBLY_STAGE|국회|PRC_9B0FF6E21FC649F093768F4663804C|소관위원회 회부|2026-12-11",
+        "outcome": "APPLIED",
+        "projectionsConsistent": true,
+        "systemKey": "국회|PRC_9B0FF6E21FC649F093768F4663804C",
+        "verified_at": "2026-12-12T06:39:27+09:00",
+        "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_changed_at": "2026-12-12T06:39:27+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
-      "committee": "",
-      "committee_referral_date": "",
+      "committee": "정무위원회",
+      "committee_referral_date": "2026-12-11",
       "detail_link": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9B0FF6E21FC649F093768F4663804C&ageFrom=22&ageTo=22",
       "government_transfer_date": "",
       "law_submit_date": "",
@@ -1018,7 +1048,7 @@
     "committee_observation": {
       "bill_id": "PRC_9D27703F6A97479F9166F3206A9D11",
       "bill_no": "2222024",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1042,12 +1072,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_9D27703F6A97479F9166F3206A9D11",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-10-24T06:34:27+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-10-23",
@@ -1109,7 +1139,7 @@
     "committee_observation": {
       "bill_id": "PRC_A2Z5X0Y2W1W2E1F1D2E6C5B8B2X6X2",
       "bill_no": "2209375",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -1125,11 +1155,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_A2Z5X0Y2W1W2E1F1D2E6C5B8B2X6X2",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2025-03-27",
@@ -1151,7 +1181,7 @@
     "committee_observation": {
       "bill_id": "PRC_A4C45244337A4BC8B41881C3F4BD7D",
       "bill_no": "2222153",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1175,12 +1205,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_A4C45244337A4BC8B41881C3F4BD7D",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-10-29T06:44:39+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-10-28",
@@ -1200,7 +1230,7 @@
     "committee_observation": {
       "bill_id": "PRC_B2A5W1W2U3V0T1U4S5T9B0B6Z0Y9Y7",
       "bill_no": "2215826",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1216,11 +1246,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_B2A5W1W2U3V0T1U4S5T9B0B6Z0Y9Y7",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-01-02",
@@ -1274,7 +1304,7 @@
     "committee_observation": {
       "bill_id": "PRC_B2C6K0K7I0H1H1F1H1V6W2U5T6T5R5",
       "bill_no": "2219718",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1290,11 +1320,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_B2C6K0K7I0H1H1F1H1V6W2U5T6T5R5",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-07-06",
@@ -1393,7 +1423,7 @@
     "committee_observation": {
       "bill_id": "PRC_BB73AADB31374F2C8CA2F6855C717E",
       "bill_no": "2222965",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1417,12 +1447,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_BB73AADB31374F2C8CA2F6855C717E",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-21T06:35:32+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-11-20",
@@ -1475,7 +1505,7 @@
     "committee_observation": {
       "bill_id": "PRC_C2B5A0I9J1H2G1F1N3M4K0J9K8S9R6",
       "bill_no": "2213019",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1491,11 +1521,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_C2B5A0I9J1H2G1F1N3M4K0J9K8S9R6",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-09-17",
@@ -1517,7 +1547,7 @@
     "committee_observation": {
       "bill_id": "PRC_C2Z4H0H7N1M8L1K0Q0P4O4X9U5T0Q2",
       "bill_no": "2203829",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1533,11 +1563,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_C2Z4H0H7N1M8L1K0Q0P4O4X9U5T0Q2",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-09-11",
@@ -1559,7 +1589,7 @@
     "committee_observation": {
       "bill_id": "PRC_D0EF706657684D4DADEE90578B9406",
       "bill_no": "2223027",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -1583,12 +1613,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_D0EF706657684D4DADEE90578B9406",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-24T06:44:18+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2026-11-23",
@@ -1608,7 +1638,7 @@
     "committee_observation": {
       "bill_id": "PRC_D2B6C0A2B2W5X1V0W4U8U5T2B3B0A7",
       "bill_no": "2217172",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1624,11 +1654,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_D2B6C0A2B2W5X1V0W4U8U5T2B3B0A7",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-03-03",
@@ -1650,7 +1680,7 @@
     "committee_observation": {
       "bill_id": "PRC_D2E5M0M6L1L1J1K4J2Q2R3P4Q6O0P6",
       "bill_no": "2210768",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1666,11 +1696,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_D2E5M0M6L1L1J1K4J2Q2R3P4Q6O0P6",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-06-13",
@@ -1692,7 +1722,7 @@
     "committee_observation": {
       "bill_id": "PRC_D2E6C0B9B0X7X1W3X4V4V1T7C7C2A2",
       "bill_no": "2221255",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1707,12 +1737,12 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_D2E6C0B9B0X7X1W3X4V4V1T7C7C2A2",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-09-11T06:34:32+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-09-10",
@@ -1732,7 +1762,7 @@
     "committee_observation": {
       "bill_id": "PRC_E2F5N1N1L0M4L1J3J3F2F2E6F7D1D1",
       "bill_no": "2214260",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1748,11 +1778,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_E2F5N1N1L0M4L1J3J3F2F2E6F7D1D1",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-11-17",
@@ -1816,7 +1846,7 @@
     "committee_observation": {
       "bill_id": "PRC_E85179AF0BB249199B32BA020A84FA",
       "bill_no": "2222098",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -1840,12 +1870,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_E85179AF0BB249199B32BA020A84FA",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-10-28T06:35:09+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2026-10-27",
@@ -1865,7 +1895,7 @@
     "committee_observation": {
       "bill_id": "PRC_F2D4D0C6C0Y7W1X3V5W9U3V8D2D8C5",
       "bill_no": "2200319",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "농림축산식품해양수산위원회",
       "decision": "",
       "decision_date": "",
@@ -1881,11 +1911,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_F2D4D0C6C0Y7W1X3V5W9U3V8D2D8C5",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "농림축산식품해양수산위원회",
       "committee_referral_date": "2024-06-12",
@@ -1940,7 +1970,7 @@
     "committee_observation": {
       "bill_id": "PRC_F2F4E0C6D1B2C1J0K3I9J4H1G2G5O0",
       "bill_no": "2200689",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1956,11 +1986,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_F2F4E0C6D1B2C1J0K3I9J4H1G2G5O0",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-06-27",
@@ -1982,7 +2012,7 @@
     "committee_observation": {
       "bill_id": "PRC_F2F5B0Y8X1G1C1C0L3H6Y1X6E2D6C7",
       "bill_no": "2213029",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -1998,11 +2028,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_F2F5B0Y8X1G1C1C0L3H6Y1X6E2D6C7",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-09-17",
@@ -2024,7 +2054,7 @@
     "committee_observation": {
       "bill_id": "PRC_H2I6G0G7F0G7N1O4M4L8L4K0K9G6H6",
       "bill_no": "2220645",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2039,11 +2069,11 @@
         "projectionsConsistent": false,
         "registered": false,
         "systemKey": "국회|PRC_H2I6G0G7F0G7N1O4M4L8L4K0K9G6H6",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-08-21",
@@ -2063,7 +2093,7 @@
     "committee_observation": {
       "bill_id": "PRC_I2G6E0F3N0O9M1N3L5L3J3S1S6Q7R7",
       "bill_no": "2217569",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2079,11 +2109,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_I2G6E0F3N0O9M1N3L5L3J3S1S6Q7R7",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-03-19",
@@ -2105,7 +2135,7 @@
     "committee_observation": {
       "bill_id": "PRC_I2G6G0F7G0E1M1M1L1M5K3K6J4Y9Y0",
       "bill_no": "2219700",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2121,11 +2151,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_I2G6G0F7G0E1M1M1L1M5K3K6J4Y9Y0",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-07-03",
@@ -2147,7 +2177,7 @@
     "committee_observation": {
       "bill_id": "PRC_I2J4I0I7H0F1F1B2C0A4B1Z3X5Y5G9",
       "bill_no": "2201560",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2163,11 +2193,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_I2J4I0I7H0F1F1B2C0A4B1Z3X5Y5G9",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-07-11",
@@ -2189,7 +2219,7 @@
     "committee_observation": {
       "bill_id": "PRC_I2J6H0P3O1P9O1M9N5M8K1T4R9S6Q5",
       "bill_no": "2217757",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -2205,11 +2235,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_I2J6H0P3O1P9O1M9N5M8K1T4R9S6Q5",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2026-03-26",
@@ -2264,7 +2294,7 @@
     "committee_observation": {
       "bill_id": "PRC_J2J5H0J8H2H6D1B5C4B6B4Z9A1I0G2",
       "bill_no": "2219132",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2280,11 +2310,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_J2J5H0J8H2H6D1B5C4B6B4Z9A1I0G2",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-07-01",
@@ -2306,7 +2336,7 @@
     "committee_observation": {
       "bill_id": "PRC_J2R6S0Q9Q1P1N1O0V1W5V3V6T5U1S0",
       "bill_no": "2222993",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "기후에너지환경노동위원회",
       "decision": "",
       "decision_date": "",
@@ -2330,12 +2360,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_J2R6S0Q9Q1P1N1O0V1W5V3V6T5U1S0",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-11-21T06:35:32+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "기후에너지환경노동위원회",
       "committee_referral_date": "2026-11-20",
@@ -2355,7 +2385,7 @@
     "committee_observation": {
       "bill_id": "PRC_K2J4H0G6C0C4B1Z6H4H9F1O9N3M1K0",
       "bill_no": "2200243",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2371,11 +2401,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_K2J4H0G6C0C4B1Z6H4H9F1O9N3M1K0",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-06-27",
@@ -2392,14 +2422,14 @@
     "status_tracking": true
   },
   "PRC_L2J6J0I9G1H8O0Q9O0O7M1L9M8T3U9": {
-    "alternative_successor_last_checked_at": "2026-12-11T08:04:23+09:00",
+    "alternative_successor_last_checked_at": "2026-12-12T06:39:27+09:00",
     "alternative_successor_pending": true,
     "bill_name": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
     "bill_no": "2221449",
     "committee_observation": {
       "bill_id": "PRC_L2J6J0I9G1H8O0Q9O0O7M1L9M8T3U9",
       "bill_no": "2221449",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "대안반영폐기",
       "decision_date": "2026-12-03",
@@ -2418,17 +2448,17 @@
         "version": "2026-09-30-v1"
       },
       "ASSEMBLY_STAGE|국회|PRC_L2J6J0I9G1H8O0Q9O0O7M1L9M8T3U9|소관위원회 회부|2026-09-21": {
-        "currentStage": "공식 대안번호 확인 필요",
+        "currentStage": "대안반영폐기",
         "eventKey": "ASSEMBLY_STAGE|국회|PRC_L2J6J0I9G1H8O0Q9O0O7M1L9M8T3U9|소관위원회 회부|2026-09-21",
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_L2J6J0I9G1H8O0Q9O0O7M1L9M8T3U9",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-12-04T06:34:31+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-09-21",
@@ -2452,7 +2482,7 @@
     "committee_observation": {
       "bill_id": "PRC_L2U6S0R3Q1Q9F1G9E5D6C4K4K3J1I8",
       "bill_no": "2217758",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -2468,11 +2498,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_L2U6S0R3Q1Q9F1G9E5D6C4K4K3J1I8",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2026-03-26",
@@ -2494,7 +2524,7 @@
     "committee_observation": {
       "bill_id": "PRC_M2A5B0Z4A2Y3Z1X7F1G1E2F9D4E5C3",
       "bill_no": "2210132",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2510,11 +2540,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_M2A5B0Z4A2Y3Z1X7F1G1E2F9D4E5C3",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-04-28",
@@ -2568,7 +2598,7 @@
     "committee_observation": {
       "bill_id": "PRC_M2L6L0J9F0G8E1F1D1E2C5K7L8J8K7",
       "bill_no": "2221328",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2583,12 +2613,12 @@
         "projectionsConsistent": false,
         "registered": false,
         "systemKey": "국회|PRC_M2L6L0J9F0G8E1F1D1E2C5K7L8J8K7",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-09-15T06:35:05+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-09-14",
@@ -2641,7 +2671,7 @@
     "committee_observation": {
       "bill_id": "PRC_M2M5U1U1T2R8S1Q4Q3M1N2L9M1K3J8",
       "bill_no": "2215177",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2657,11 +2687,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_M2M5U1U1T2R8S1Q4Q3M1N2L9M1K3J8",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-12-12",
@@ -2683,7 +2713,7 @@
     "committee_observation": {
       "bill_id": "PRC_N2N6M0N2U2V5T1S0S4R6R1H5H3G9H9",
       "bill_no": "2217183",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2699,11 +2729,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_N2N6M0N2U2V5T1S0S4R6R1H5H3G9H9",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-03-04",
@@ -2725,7 +2755,7 @@
     "committee_observation": {
       "bill_id": "PRC_N2U4W0D6A1J9H1O8L0G5E2P6M1T5R5",
       "bill_no": "2201030",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2741,11 +2771,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_N2U4W0D6A1J9H1O8L0G5E2P6M1T5R5",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-06-28",
@@ -2767,7 +2797,7 @@
     "committee_observation": {
       "bill_id": "PRC_O2M5N1M2K2L4S1T7R1S2Q4R3P5Q1F5",
       "bill_no": "2215800",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -2783,11 +2813,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_O2M5N1M2K2L4S1T7R1S2Q4R3P5Q1F5",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2026-01-02",
@@ -2809,7 +2839,7 @@
     "committee_observation": {
       "bill_id": "PRC_O2O6M0C7C1B6B1Z4A2Z9Z1H8H5G9E0",
       "bill_no": "2220774",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2824,12 +2854,12 @@
         "projectionsConsistent": false,
         "registered": false,
         "systemKey": "국회|PRC_O2O6M0C7C1B6B1Z4A2Z9Z1H8H5G9E0",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-08-27T09:56:19+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-08-26",
@@ -2882,7 +2912,7 @@
     "committee_observation": {
       "bill_id": "PRC_P2O4W0W6U1V0U0U8S5T2B0Z7A9Y9Z1",
       "bill_no": "2200309",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2898,11 +2928,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_P2O4W0W6U1V0U0U8S5T2B0Z7A9Y9Z1",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-06-27",
@@ -2924,7 +2954,7 @@
     "committee_observation": {
       "bill_id": "PRC_P2P4O0N5L3U1S1T6A1Z9X3G8E4D3C5",
       "bill_no": "2206847",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2940,11 +2970,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_P2P4O0N5L3U1S1T6A1Z9X3G8E4D3C5",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-12-24",
@@ -2966,7 +2996,7 @@
     "committee_observation": {
       "bill_id": "PRC_P2P6Y0Y1W0X8V1W5U4C5D4B8B8A0A7",
       "bill_no": "2215987",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -2982,11 +3012,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_P2P6Y0Y1W0X8V1W5U4C5D4B8B8A0A7",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-01-13",
@@ -3008,7 +3038,7 @@
     "committee_observation": {
       "bill_id": "PRC_Q2N4M0V7B1A8Z1Y0U0T4Q0Z7Y1H3G2",
       "bill_no": "2203728",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3024,11 +3054,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_Q2N4M0V7B1A8Z1Y0U0T4Q0Z7Y1H3G2",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-09-09",
@@ -3050,7 +3080,7 @@
     "committee_observation": {
       "bill_id": "PRC_Q2Q6Y0Y2X0Y9W1W6V0D7D3C4C9A5B2",
       "bill_no": "2217131",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3066,11 +3096,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_Q2Q6Y0Y2X0Y9W1W6V0D7D3C4C9A5B2",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-03-03",
@@ -3153,14 +3183,14 @@
     "tracking_excluded_reason": "HUB_X_OR_TERMINAL_20261021"
   },
   "PRC_R2Z6A0Y2Y1W2V1W0D3E6C1D5B4C1A9": {
-    "alternative_successor_last_checked_at": "2026-12-11T08:04:23+09:00",
+    "alternative_successor_last_checked_at": "2026-12-12T06:39:27+09:00",
     "alternative_successor_pending": true,
     "bill_name": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
     "bill_no": "2216841",
     "committee_observation": {
       "bill_id": "PRC_R2Z6A0Y2Y1W2V1W0D3E6C1D5B4C1A9",
       "bill_no": "2216841",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "대안반영폐기",
       "decision_date": "2026-12-03",
@@ -3180,17 +3210,17 @@
         "version": "2026-09-30-v1"
       },
       "ASSEMBLY_STAGE|국회|PRC_R2Z6A0Y2Y1W2V1W0D3E6C1D5B4C1A9|소관위원회 회부|2026-02-13": {
-        "currentStage": "공식 대안번호 확인 필요",
+        "currentStage": "대안반영폐기",
         "eventKey": "ASSEMBLY_STAGE|국회|PRC_R2Z6A0Y2Y1W2V1W0D3E6C1D5B4C1A9|소관위원회 회부|2026-02-13",
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_R2Z6A0Y2Y1W2V1W0D3E6C1D5B4C1A9",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-12-04T06:34:31+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-02-13",
@@ -3211,14 +3241,14 @@
     "successor_resolution_status": "pending"
   },
   "PRC_S2A5Z0Z8Y2W0F0D9E3J5F0D6C7C1B8": {
-    "alternative_successor_last_checked_at": "2026-12-11T08:04:23+09:00",
+    "alternative_successor_last_checked_at": "2026-12-12T06:39:27+09:00",
     "alternative_successor_pending": true,
     "bill_name": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
     "bill_no": "2212623",
     "committee_observation": {
       "bill_id": "PRC_S2A5Z0Z8Y2W0F0D9E3J5F0D6C7C1B8",
       "bill_no": "2212623",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "대안반영폐기",
       "decision_date": "2026-12-03",
@@ -3238,17 +3268,17 @@
         "version": "2026-09-30-v1"
       },
       "ASSEMBLY_STAGE|국회|PRC_S2A5Z0Z8Y2W0F0D9E3J5F0D6C7C1B8|소관위원회 회부|2025-09-04": {
-        "currentStage": "공식 대안번호 확인 필요",
+        "currentStage": "대안반영폐기",
         "eventKey": "ASSEMBLY_STAGE|국회|PRC_S2A5Z0Z8Y2W0F0D9E3J5F0D6C7C1B8|소관위원회 회부|2025-09-04",
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_S2A5Z0Z8Y2W0F0D9E3J5F0D6C7C1B8",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-12-04T06:34:31+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-09-04",
@@ -3307,7 +3337,7 @@
     "committee_observation": {
       "bill_id": "PRC_S2R4A0Z7Y1E8D1H0E0D3L2K7K0I1E3",
       "bill_no": "2203612",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3323,11 +3353,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_S2R4A0Z7Y1E8D1H0E0D3L2K7K0I1E3",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-09-05",
@@ -3349,7 +3379,7 @@
     "committee_observation": {
       "bill_id": "PRC_S2T6R0S4Q0Y6Z1X0X5W8X2V1D1D0C7",
       "bill_no": "2218241",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3365,11 +3395,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_S2T6R0S4Q0Y6Z1X0X5W8X2V1D1D0C7",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-04-13",
@@ -3391,7 +3421,7 @@
     "committee_observation": {
       "bill_id": "PRC_T2R6S0R9R0Q2X1Y3X2X0V2U5U0C8D9",
       "bill_no": "2221158",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3406,11 +3436,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_T2R6S0R9R0Q2X1Y3X2X0V2U5U0C8D9",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-09-09",
@@ -3430,7 +3460,7 @@
     "committee_observation": {
       "bill_id": "PRC_T2S5Q0Y3Z2A0Z1X5W1E8E3D1C4A7I8",
       "bill_no": "2209692",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3446,11 +3476,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_T2S5Q0Y3Z2A0Z1X5W1E8E3D1C4A7I8",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-04-11",
@@ -3505,7 +3535,7 @@
     "committee_observation": {
       "bill_id": "PRC_U2S5T0R6R1Q8Q1Y1Z3X0Y5W1V5V7D9",
       "bill_no": "2211551",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -3521,11 +3551,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_U2S5T0R6R1Q8Q1Y1Z3X0Y5W1V5V7D9",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2025-07-21",
@@ -3577,14 +3607,14 @@
     "status_tracking": false
   },
   "PRC_X2E4D0C9D2B7X1W0X4V9U1C4D2B3A0": {
-    "alternative_successor_last_checked_at": "2026-12-11T08:04:23+09:00",
+    "alternative_successor_last_checked_at": "2026-12-12T06:39:27+09:00",
     "alternative_successor_pending": true,
     "bill_name": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
     "bill_no": "2205255",
     "committee_observation": {
       "bill_id": "PRC_X2E4D0C9D2B7X1W0X4V9U1C4D2B3A0",
       "bill_no": "2205255",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "대안반영폐기",
       "decision_date": "2026-12-03",
@@ -3604,17 +3634,17 @@
         "version": "2026-09-30-v1"
       },
       "ASSEMBLY_STAGE|국회|PRC_X2E4D0C9D2B7X1W0X4V9U1C4D2B3A0|소관위원회 회부|2024-11-06": {
-        "currentStage": "공식 대안번호 확인 필요",
+        "currentStage": "대안반영폐기",
         "eventKey": "ASSEMBLY_STAGE|국회|PRC_X2E4D0C9D2B7X1W0X4V9U1C4D2B3A0|소관위원회 회부|2024-11-06",
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_X2E4D0C9D2B7X1W0X4V9U1C4D2B3A0",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-12-04T06:34:31+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-11-06",
@@ -3640,7 +3670,7 @@
     "committee_observation": {
       "bill_id": "PRC_X2V5T1U1C2C7A1B1Z1A7Y2Z3H5H8F9",
       "bill_no": "2215027",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3656,11 +3686,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_X2V5T1U1C2C7A1B1Z1A7Y2Z3H5H8F9",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-12-10",
@@ -3682,7 +3712,7 @@
     "committee_observation": {
       "bill_id": "PRC_X2X5V1W1E0F3D1D7B2A0B4I9J4H0I6",
       "bill_no": "2214110",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3698,11 +3728,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_X2X5V1W1E0F3D1D7B2A0B4I9J4H0I6",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-11-12",
@@ -3724,7 +3754,7 @@
     "committee_observation": {
       "bill_id": "PRC_X2X6W0W8V0T7U1C7C2A4Z3A3Y7Z6H5",
       "bill_no": "2220990",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3739,12 +3769,12 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_X2X6W0W8V0T7U1C7C2A4Z3A3Y7Z6H5",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-09-03T06:34:34+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-09-02",
@@ -3764,7 +3794,7 @@
     "committee_observation": {
       "bill_id": "PRC_X2X6W0X7V2V2D1C3C3A6B1Z6A2I0G1",
       "bill_no": "2222216",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "보건복지위원회",
       "decision": "",
       "decision_date": "",
@@ -3788,12 +3818,12 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_X2X6W0X7V2V2D1C3C3A6B1Z6A2I0G1",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-10-30T06:34:14+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "보건복지위원회",
       "committee_referral_date": "2026-10-29",
@@ -3813,7 +3843,7 @@
     "committee_observation": {
       "bill_id": "PRC_Y2Z4H0F5E3D1E1M6L2J0N4M8K2S3T2",
       "bill_no": "2200869",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3829,11 +3859,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_Y2Z4H0F5E3D1E1M6L2J0N4M8K2S3T2",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2024-06-27",
@@ -3850,14 +3880,14 @@
     "status_tracking": true
   },
   "PRC_Y2Z6H0F1G2E7E1C4E5L7M2K8L9J6H5": {
-    "alternative_successor_last_checked_at": "2026-12-11T08:04:23+09:00",
+    "alternative_successor_last_checked_at": "2026-12-12T06:39:27+09:00",
     "alternative_successor_pending": true,
     "bill_name": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
     "bill_no": "2216393",
     "committee_observation": {
       "bill_id": "PRC_Y2Z6H0F1G2E7E1C4E5L7M2K8L9J6H5",
       "bill_no": "2216393",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "대안반영폐기",
       "decision_date": "2026-12-03",
@@ -3877,17 +3907,17 @@
         "version": "2026-09-30-v1"
       },
       "ASSEMBLY_STAGE|국회|PRC_Y2Z6H0F1G2E7E1C4E5L7M2K8L9J6H5|소관위원회 회부|2026-01-29": {
-        "currentStage": "공식 대안번호 확인 필요",
+        "currentStage": "대안반영폐기",
         "eventKey": "ASSEMBLY_STAGE|국회|PRC_Y2Z6H0F1G2E7E1C4E5L7M2K8L9J6H5|소관위원회 회부|2026-01-29",
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_Y2Z6H0F1G2E7E1C4E5L7M2K8L9J6H5",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-12-04T06:34:31+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-01-29",
@@ -3908,14 +3938,14 @@
     "successor_resolution_status": "pending"
   },
   "PRC_Z2A5Y0Y1X1V4D1C4A4B0J5J0H2G4H6": {
-    "alternative_successor_last_checked_at": "2026-12-11T08:04:23+09:00",
+    "alternative_successor_last_checked_at": "2026-12-12T06:39:27+09:00",
     "alternative_successor_pending": true,
     "bill_name": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
     "bill_no": "2207513",
     "committee_observation": {
       "bill_id": "PRC_Z2A5Y0Y1X1V4D1C4A4B0J5J0H2G4H6",
       "bill_no": "2207513",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "대안반영폐기",
       "decision_date": "2026-12-03",
@@ -3935,17 +3965,17 @@
         "version": "2026-09-30-v1"
       },
       "ASSEMBLY_STAGE|국회|PRC_Z2A5Y0Y1X1V4D1C4A4B0J5J0H2G4H6|소관위원회 회부|2025-01-16": {
-        "currentStage": "공식 대안번호 확인 필요",
+        "currentStage": "대안반영폐기",
         "eventKey": "ASSEMBLY_STAGE|국회|PRC_Z2A5Y0Y1X1V4D1C4A4B0J5J0H2G4H6|소관위원회 회부|2025-01-16",
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_Z2A5Y0Y1X1V4D1C4A4B0J5J0H2G4H6",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
     "last_status_changed_at": "2026-12-04T06:34:31+09:00",
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-01-16",
@@ -3971,7 +4001,7 @@
     "committee_observation": {
       "bill_id": "PRC_Z2A6Y0X1X1N5O1M0M0K0M2K6K1S6T0",
       "bill_no": "2216112",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -3987,11 +4017,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_Z2A6Y0X1X1N5O1M0M0K0M2K6K1S6T0",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-01-19",
@@ -4013,7 +4043,7 @@
     "committee_observation": {
       "bill_id": "PRC_Z2X5Y1G2E0F4D1D7B5D5Y3Z1X4X1W2",
       "bill_no": "2215503",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -4029,11 +4059,11 @@
         "outcome": "SUPERSEDED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_Z2X5Y1G2E0F4D1D7B5D5Y3Z1X4X1W2",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2025-12-23",
@@ -4049,13 +4079,52 @@
     "proposer": "박범계",
     "status_tracking": true
   },
+  "PRC_Z2X6F0D3C2D7C1K4I2H0I0G6O9N2M5": {
+    "bill_name": "독점규제 및 공정거래에 관한 법률 일부개정법률안",
+    "bill_no": "2223889",
+    "committee_observation": {
+      "bill_id": "PRC_Z2X6F0D3C2D7C1K4I2H0I0G6O9N2M5",
+      "bill_no": "2223889",
+      "checked_at": "2026-12-12T06:39:27+09:00",
+      "committee": "",
+      "decision": "",
+      "decision_date": "",
+      "official_url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_Z2X6F0D3C2D7C1K4I2H0I0G6O9N2M5&ageFrom=22&ageTo=22"
+    },
+    "first_seen_at": "2026-12-12T06:38:37+09:00",
+    "hub_lifecycle_outbox": {},
+    "hub_lifecycle_receipts": {
+      "ASSEMBLY_STAGE|국회|PRC_Z2X6F0D3C2D7C1K4I2H0I0G6O9N2M5|발의/접수|2026-12-11": {
+        "currentStage": "발의/접수",
+        "eventKey": "ASSEMBLY_STAGE|국회|PRC_Z2X6F0D3C2D7C1K4I2H0I0G6O9N2M5|발의/접수|2026-12-11",
+        "outcome": "UNCHANGED",
+        "projectionsConsistent": true,
+        "systemKey": "국회|PRC_Z2X6F0D3C2D7C1K4I2H0I0G6O9N2M5",
+        "verified_at": "2026-12-12T06:39:27+09:00",
+        "version": "2026-09-30-v1"
+      }
+    },
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
+    "lifecycle": {
+      "committee": "",
+      "committee_referral_date": "",
+      "detail_link": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_Z2X6F0D3C2D7C1K4I2H0I0G6O9N2M5&ageFrom=22&ageTo=22",
+      "government_transfer_date": "",
+      "law_submit_date": "",
+      "plenary_date": ""
+    },
+    "lifecycle_initialized_at": "2026-12-12T06:39:27+09:00",
+    "matched_law": "독점규제 및 공정거래에 관한 법률",
+    "post_plenary_master_initialized_at": "2026-12-12T06:57:47+09:00",
+    "proposal_date": "2026-12-11"
+  },
   "PRC_Z2X6W0X6E1F2D1E7C1D5B4C3Y3W0W8": {
     "bill_name": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
     "bill_no": "2219375",
     "committee_observation": {
       "bill_id": "PRC_Z2X6W0X6E1F2D1E7C1D5B4C3Y3W0W8",
       "bill_no": "2219375",
-      "checked_at": "2026-12-11T08:04:23+09:00",
+      "checked_at": "2026-12-12T06:39:27+09:00",
       "committee": "정무위원회",
       "decision": "",
       "decision_date": "",
@@ -4071,11 +4140,11 @@
         "outcome": "UNCHANGED",
         "projectionsConsistent": true,
         "systemKey": "국회|PRC_Z2X6W0X6E1F2D1E7C1D5B4C3Y3W0W8",
-        "verified_at": "2026-12-11T06:38:20+09:00",
+        "verified_at": "2026-12-12T06:39:27+09:00",
         "version": "2026-09-30-v1"
       }
     },
-    "last_status_checked_at": "2026-12-11T08:04:23+09:00",
+    "last_status_checked_at": "2026-12-12T06:39:27+09:00",
     "lifecycle": {
       "committee": "정무위원회",
       "committee_referral_date": "2026-07-01",
